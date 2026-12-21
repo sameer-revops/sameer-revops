@@ -12,6 +12,7 @@ That experience shaped how I build automations. A rep should be able to see the 
 ![n8n](https://img.shields.io/badge/n8n-13283C?style=for-the-badge&logo=n8n&logoColor=FF758B)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13283C?style=for-the-badge&logo=postgresql&logoColor=8CCBFF)
 ![Supabase](https://img.shields.io/badge/Supabase-13283C?style=for-the-badge&logo=supabase&logoColor=45DBA0)
+![Power BI](assets/power-bi.svg)
 ![Gemini](https://img.shields.io/badge/Gemini-13283C?style=for-the-badge&logo=googlegemini&logoColor=A5B9FF)
 ![Python](https://img.shields.io/badge/Python-13283C?style=for-the-badge&logo=python&logoColor=FFD45C)
 
