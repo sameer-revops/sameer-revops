@@ -4,7 +4,9 @@
 
 I build workflows that help sales teams decide which accounts to research, why a company might need a service, and what a rep should do next. My background in B2B SaaS sales shapes how I design those handoffs.
 
-## Project highlight · Sales signal automation
+## [Signal Desk · Sales signal automation](https://github.com/sameer-revops/signal-desk-gtm-automation)
+
+[![Signal Desk results from nine feeds](https://raw.githubusercontent.com/sameer-revops/signal-desk-gtm-automation/main/dashboard.png)](https://github.com/sameer-revops/signal-desk-gtm-automation)
 
 When a supplier gets into financial trouble, which customer is actually affected? I built a workflow around that question.
 
