@@ -20,10 +20,6 @@ That experience shaped how I build automations. A rep should be able to see the 
 
 **Which news stories warrant a sales follow-up?** I built an n8n workflow that looks for a named buyer and a supporting quote, retrieves relevant service descriptions from Supabase, and prepares a HubSpot task for review.
 
-| Unique articles | Evaluations | Distinct articles reviewed | Qualified signals |
-| :---: | :---: | :---: | :---: |
-| **397** | **9** | **8** | **1** |
-
 One test run showed why counting model calls can overstate coverage. Two feeds carried the same story, so nine evaluations covered eight articles. My next experiment is to remove duplicates before sampling and measure how much coverage improves at the same cost.
 
 ## Skills I use
