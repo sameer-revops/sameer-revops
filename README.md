@@ -1,20 +1,29 @@
-# MD Sofi Sameer
+<img src="assets/revops.svg" width="100%" alt="MD Sofi Sameer — Revenue Operations and GTM Automation">
 
-**Revenue Operations · Sales Operations · GTM Automation**
+[LinkedIn](https://www.linkedin.com/in/mdsofisameer) · [Signal Desk](https://github.com/sameer-revops/signal-desk-gtm-automation) · [Workflow JSON](https://github.com/sameer-revops/signal-desk-gtm-automation/blob/main/n8n/sales.json) · [SQL](https://github.com/sameer-revops/signal-desk-gtm-automation/tree/main/sql)
 
-I started in electronics and communication engineering and moved into B2B SaaS sales. As a sales development intern at SignalX.ai, I researched accounts, ran outreach, followed up with prospects and tracked conversations in HubSpot. That experience got me interested in what happens between finding an account and giving a sales rep a useful next step.
+## About me
 
-I enjoy building systems that make those decisions easier to check. If a workflow recommends a company, I want the rep to see the source, the reason for the recommendation and what still needs a human decision.
+I build sales workflows that help reps decide who to contact and why. I studied electronics and communication engineering, then moved into B2B SaaS sales. During my SDR internship at SignalX.ai, I researched accounts, ran outreach and tracked follow-ups in HubSpot.
 
-## [Signal Desk · From industry news to a sales task](https://github.com/sameer-revops/signal-desk-gtm-automation)
+That experience shaped how I build automations. A rep should be able to see the source, understand the recommendation and decide what still needs a human check.
 
-[![Signal Desk Power BI report preview](https://raw.githubusercontent.com/sameer-revops/signal-desk-gtm-automation/main/power-bi/Layouts/Preview.png)](https://github.com/sameer-revops/signal-desk-gtm-automation)
+![HubSpot](https://img.shields.io/badge/HubSpot-13283C?style=for-the-badge&logo=hubspot&logoColor=FF825B)
+![n8n](https://img.shields.io/badge/n8n-13283C?style=for-the-badge&logo=n8n&logoColor=FF758B)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13283C?style=for-the-badge&logo=postgresql&logoColor=8CCBFF)
+![Supabase](https://img.shields.io/badge/Supabase-13283C?style=for-the-badge&logo=supabase&logoColor=45DBA0)
+![Gemini](https://img.shields.io/badge/Gemini-13283C?style=for-the-badge&logo=googlegemini&logoColor=A5B9FF)
+![Python](https://img.shields.io/badge/Python-13283C?style=for-the-badge&logo=python&logoColor=FFD45C)
 
-[Explore the n8n workflow](https://github.com/sameer-revops/signal-desk-gtm-automation/blob/main/n8n/sales.json) · [View the Power BI projects](https://github.com/sameer-revops/signal-desk-gtm-automation/tree/main/power-bi) · [Read the SQL](https://github.com/sameer-revops/signal-desk-gtm-automation/tree/main/sql)
+## Featured project · [Signal Desk](https://github.com/sameer-revops/signal-desk-gtm-automation)
 
-I built a workflow that collects news, checks for a named buyer and supporting evidence, and retrieves relevant service details before preparing a follow-up. I used PostgreSQL and Power BI to track where articles drop out of the process.
+**Which news stories warrant a sales follow-up?** I built an n8n workflow that looks for a named buyer and a supporting quote, retrieves relevant service descriptions from Supabase, and prepares a HubSpot task for review.
 
-One test exposed a sampling problem. Nine evaluations covered only eight distinct articles because two feeds carried the same story. That gave me a concrete improvement to test next. How much more coverage can I get by removing duplicate URLs before the model sees them?
+| Unique articles | Evaluations | Distinct articles reviewed | Qualified signals |
+| :---: | :---: | :---: | :---: |
+| **397** | **9** | **8** | **1** |
+
+One test run showed why counting model calls can overstate coverage. Two feeds carried the same story, so nine evaluations covered eight articles. My next experiment is to remove duplicates before sampling and measure how much coverage improves at the same cost.
 
 ## Skills I use
 
@@ -34,5 +43,3 @@ One test exposed a sampling problem. Nine evaluations covered only eight distinc
 - **AI agents** — Learn when an agent should retrieve more evidence, ask for human review or stop. I want to evaluate those decisions against examples labelled by people.
 
 I’m interested in Revenue Operations, Sales Operations and GTM Engineering roles where I can work directly with sales teams and build the tools they use.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/mdsofisameer)
